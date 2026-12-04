@@ -12,6 +12,8 @@ python3 -m receipts memo --replay fixtures/bonk  # a full memo from recorded res
 
 > Read-only research. Receipts never trades, signs a transaction or connects a wallet. Not financial advice.
 
+**Demo video (2:41):** [watch / download the demo (MP4)](https://github.com/inunanba/receipts-solana-token-memo/releases/download/v1.0-demo/Receipts-Pitch-v7-Owner-Approved.mp4) · [release page](https://github.com/inunanba/receipts-solana-token-memo/releases/tag/v1.0-demo)
+
 ## Who it is for
 
 Someone in a group chat gets a Solana token address and the message "this one is going to fly". Before they press buy, they paste the address into Receipts and get back a one-minute memo:
