@@ -1,0 +1,14 @@
+{
+ "body": null,
+ "error": "HTTPError: 503",
+ "fetched_at": "2026-12-03T03:00:00Z",
+ "id": "gt_info",
+ "label": "gt",
+ "method": "GET",
+ "notes": "",
+ "request": null,
+ "sha256": "",
+ "status": "error",
+ "subject": "",
+ "url": "https://api.geckoterminal.com/x/info"
+}

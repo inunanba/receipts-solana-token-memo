@@ -1,0 +1,14 @@
+{
+ "body": null,
+ "error": "HTTPError: 404 HTTP Error 404: Not Found",
+ "fetched_at": "2026-12-03T05:08:10Z",
+ "id": "cg_coin",
+ "label": "CoinGecko coin by Solana contract",
+ "method": "GET",
+ "notes": "",
+ "request": null,
+ "sha256": "",
+ "status": "error",
+ "subject": "EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ",
+ "url": "https://pro-api.coingecko.com/api/v3/coins/solana/contract/EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ"
+}

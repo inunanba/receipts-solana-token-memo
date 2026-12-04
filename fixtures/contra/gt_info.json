@@ -1,0 +1,73 @@
+{
+ "body": {
+  "data": {
+   "attributes": {
+    "address": "EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ",
+    "banner_image_url": null,
+    "categories": [],
+    "coingecko_coin_id": null,
+    "decimals": 6,
+    "description": "CONTRACOIN was launched on StonkFun.",
+    "developer_address": null,
+    "developer_holding_percentage": null,
+    "discord_url": null,
+    "farcaster_url": null,
+    "freeze_authority": null,
+    "gt_category_ids": [],
+    "gt_score": 30.38961038961039,
+    "gt_score_details": {
+     "creation": 100.0,
+     "holders": 57.5,
+     "info": 20.0,
+     "pool": 14.286,
+     "transaction": 0.0
+    },
+    "gt_verified": false,
+    "holders": {
+     "count": 68,
+     "distribution_percentage": {
+      "11_20": "5.1869",
+      "21_40": "1.4965",
+      "rest": "0.0921",
+      "top_10": "93.2245"
+     },
+     "last_updated": "2026-12-03T03:15:10Z"
+    },
+    "image": {
+     "large": "https://assets.geckoterminal.com/8f3maazux89kz6vejq3w1coauj44",
+     "small": "https://assets.geckoterminal.com/xm1eaco7n4nndnw3kah7dv3gqcm3",
+     "thumb": "https://assets.geckoterminal.com/n7jbo9j4pr0tby630ac8pz9nbpj2"
+    },
+    "image_url": "https://assets.geckoterminal.com/8f3maazux89kz6vejq3w1coauj44",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "launchpad_details": {
+     "completed": true,
+     "completed_at": "2026-09-18T21:10:02.000Z",
+     "graduation_percentage": 100.0,
+     "migrated_destination_pool_address": "3UKp5zpzCZsEyDRxBPSTcBihJ9PcEU7xh3yicvgmeVcQ"
+    },
+    "mint_authority": null,
+    "name": "CONTRACOIN",
+    "symbol": "CONTRA",
+    "telegram_handle": null,
+    "twitter_handle": null,
+    "websites": [],
+    "zora_url": null
+   },
+   "id": "solana_EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ",
+   "type": "token"
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T05:08:10Z",
+ "id": "gt_info",
+ "label": "CoinGecko onchain token info: holders, authorities, score",
+ "method": "GET",
+ "notes": "",
+ "request": null,
+ "sha256": "e23a8202fd657e2ac0db97a6db6d6b49a09fe877ca82cfb9b176cf492f88afbf",
+ "status": "ok",
+ "subject": "EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ",
+ "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ/info"
+}

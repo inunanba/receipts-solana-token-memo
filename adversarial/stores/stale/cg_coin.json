@@ -1,0 +1,34 @@
+{
+ "body": {
+  "contract_address": "TestMint1111111111111111111111111111111111",
+  "market_cap_rank": 900,
+  "market_data": {
+   "current_price": {
+    "usd": 0.5
+   },
+   "market_cap": {
+    "usd": 9800000
+   },
+   "price_change_percentage_24h": -3.21,
+   "total_volume": {
+    "usd": 1200000
+   }
+  },
+  "name": "Test Token",
+  "platforms": {
+   "solana": "TestMint1111111111111111111111111111111111"
+  },
+  "symbol": "tst"
+ },
+ "error": "",
+ "fetched_at": "2026-11-30T03:00:00Z",
+ "id": "cg_coin",
+ "label": "cg",
+ "method": "GET",
+ "notes": "",
+ "request": null,
+ "sha256": "ba20c321174ebc9929fbc6a9aa252533a730ee2129f6843d108614a2bad402fd",
+ "status": "ok",
+ "subject": "",
+ "url": "https://api.coingecko.com/api/v3/coins/solana/contract/MINT"
+}

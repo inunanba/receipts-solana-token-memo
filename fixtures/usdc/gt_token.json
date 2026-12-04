@@ -1,0 +1,54 @@
+{
+ "body": {
+  "data": {
+   "attributes": {
+    "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "coingecko_coin_id": "usd-coin",
+    "decimals": 6,
+    "fdv_usd": "8395645806.71173",
+    "image_url": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+    "market_cap_usd": "68677562543.4209",
+    "name": "USD Coin",
+    "normalized_total_supply": "8387168060.01026",
+    "price_usd": "1.0010107997",
+    "symbol": "USDC",
+    "total_reserve_in_usd": "311635112.437233135469047071733928926628922404000756657126818187338870150608858149725969995744480864987494039684",
+    "total_supply": "8387168060010257.0",
+    "volume_usd": {
+     "h24": "486141047.525216"
+    }
+   },
+   "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_G2h61aaxmS1QYGaR25BXDh8d9NHjfnE2Yh6WYTvZGXpP",
+       "type": "pool"
+      },
+      {
+       "id": "solana_9XZav5mHCvufoxB9ir9PVXp38Zvu2phwPKWy5Nb63euB",
+       "type": "pool"
+      },
+      {
+       "id": "solana_Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+       "type": "pool"
+      }
+     ]
+    }
+   },
+   "type": "token"
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T04:13:56Z",
+ "id": "gt_token",
+ "label": "CoinGecko onchain token (GeckoTerminal)",
+ "method": "GET",
+ "notes": "",
+ "request": null,
+ "sha256": "477ac92b0d99ef29599a1fe1949e6ecfa3374cbe5de72ab4083e02ae1fd3da14",
+ "status": "ok",
+ "subject": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+ "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+}

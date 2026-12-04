@@ -1,0 +1,21 @@
+{
+ "body": null,
+ "error": "HTTPError: 429 HTTP Error 429: Too Many Requests",
+ "fetched_at": "2026-12-03T04:13:51Z",
+ "id": "rpc_largest",
+ "label": "Solana RPC getTokenLargestAccounts",
+ "method": "POST",
+ "notes": "",
+ "request": {
+  "id": 1,
+  "jsonrpc": "2.0",
+  "method": "getTokenLargestAccounts",
+  "params": [
+   "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+  ]
+ },
+ "sha256": "",
+ "status": "error",
+ "subject": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+ "url": "https://api.mainnet-beta.solana.com"
+}

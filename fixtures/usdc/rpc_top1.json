@@ -1,0 +1,212 @@
+{
+ "body": {
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.3.0-beta.2",
+    "slot": 476832801
+   },
+   "value": [
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "isNative": false,
+         "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+         "owner": "7VHUFJHWu2CuExkJcJrzhQPJ2oygupTWkL2A2For4BmE",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "0",
+          "decimals": 6,
+          "uiAmount": 0.0,
+          "uiAmountString": "0"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token",
+       "space": 165
+      },
+      "executable": false,
+      "lamports": 2039280,
+      "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "rentEpoch": 18446744073709551615,
+      "space": 165
+     },
+     "pubkey": "3GMbR4zRAvyRxaRbCDbgR2f1gPSKm5CQBpSp1u4e3B7w"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "isNative": false,
+         "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+         "owner": "7VHUFJHWu2CuExkJcJrzhQPJ2oygupTWkL2A2For4BmE",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "1885567585824018",
+          "decimals": 6,
+          "uiAmount": 1885567585.824018,
+          "uiAmountString": "1885567585.824018"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token",
+       "space": 165
+      },
+      "executable": false,
+      "lamports": 2040821,
+      "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "rentEpoch": 18446744073709551615,
+      "space": 165
+     },
+     "pubkey": "3emsAVdmGKERbHjmGfQ6oZ1e35dkf5iYcS6U4CPKFVaa"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "isNative": false,
+         "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+         "owner": "7VHUFJHWu2CuExkJcJrzhQPJ2oygupTWkL2A2For4BmE",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "34726150",
+          "decimals": 6,
+          "uiAmount": 34.72615,
+          "uiAmountString": "34.72615"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token",
+       "space": 165
+      },
+      "executable": false,
+      "lamports": 2039280,
+      "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "rentEpoch": 18446744073709551615,
+      "space": 165
+     },
+     "pubkey": "4kokFKCFMxpCpG41yLYkLEqXW8g1WPfCt2NC9KGivY6N"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "isNative": false,
+         "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+         "owner": "7VHUFJHWu2CuExkJcJrzhQPJ2oygupTWkL2A2For4BmE",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "0",
+          "decimals": 6,
+          "uiAmount": 0.0,
+          "uiAmountString": "0"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token",
+       "space": 165
+      },
+      "executable": false,
+      "lamports": 2039280,
+      "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "rentEpoch": 18446744073709551615,
+      "space": 165
+     },
+     "pubkey": "7k6AqXjSA8u9B7MJki5uQUhWUG163CRgHGoCbNYBsMw6"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "isNative": false,
+         "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+         "owner": "7VHUFJHWu2CuExkJcJrzhQPJ2oygupTWkL2A2For4BmE",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "0",
+          "decimals": 6,
+          "uiAmount": 0.0,
+          "uiAmountString": "0"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token",
+       "space": 165
+      },
+      "executable": false,
+      "lamports": 2039280,
+      "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "rentEpoch": 18446744073709551615,
+      "space": 165
+     },
+     "pubkey": "D7EFDsvCTC9BdnieJkc9BS2gTstUZbxJXNS4CyXFVpVJ"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "isNative": false,
+         "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+         "owner": "7VHUFJHWu2CuExkJcJrzhQPJ2oygupTWkL2A2For4BmE",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "0",
+          "decimals": 6,
+          "uiAmount": 0.0,
+          "uiAmountString": "0"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token",
+       "space": 165
+      },
+      "executable": false,
+      "lamports": 2039280,
+      "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "rentEpoch": 18446744073709551615,
+      "space": 165
+     },
+     "pubkey": "G8ZyAf8rDbSt4ctyRHTkH6cU7nYrC5r5B3vgZD4TqHFL"
+    }
+   ]
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T04:13:58Z",
+ "id": "rpc_top1",
+ "label": "Solana RPC getTokenAccountsByOwner (biggest holder, this mint)",
+ "method": "POST",
+ "notes": "",
+ "request": {
+  "id": 1,
+  "jsonrpc": "2.0",
+  "method": "getTokenAccountsByOwner",
+  "params": [
+   "7VHUFJHWu2CuExkJcJrzhQPJ2oygupTWkL2A2For4BmE",
+   {
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "encoding": "jsonParsed"
+   }
+  ]
+ },
+ "sha256": "04235038783fe80cdba5c32f9d4bbf3c8c33f190ccea8dc309f2a5cec1fc7550",
+ "status": "ok",
+ "subject": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+ "url": "https://api.mainnet-beta.solana.com"
+}

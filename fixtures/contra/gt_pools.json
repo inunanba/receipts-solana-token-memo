@@ -1,0 +1,116 @@
+{
+ "body": {
+  "data": [
+   {
+    "attributes": {
+     "address": "3UKp5zpzCZsEyDRxBPSTcBihJ9PcEU7xh3yicvgmeVcQ",
+     "base_token_price_native_currency": "0.0251072978914978",
+     "base_token_price_quote_token": "904992.147039079",
+     "base_token_price_usd": "1.8286728092",
+     "fdv_usd": "2020.6504721409",
+     "market_cap_usd": null,
+     "name": "CYPH / CONTRA",
+     "pool_created_at": "2026-09-18T21:09:59Z",
+     "price_change_percentage": {
+      "h1": "0",
+      "h24": "0",
+      "h6": "0",
+      "m15": "0",
+      "m30": "0",
+      "m5": "0"
+     },
+     "quote_token_price_base_token": "0.000001104981964",
+     "quote_token_price_native_currency": "0.0000000277431113337756",
+     "quote_token_price_usd": "0.000002020650472140875749150033970928263269819240502814313899513726",
+     "reserve_in_usd": "2931.9101",
+     "token_price_usd": "0.000002020650472140875749150033970928263269819240502814313899513726",
+     "transactions": {
+      "h1": {
+       "buyers": 0,
+       "buys": 0,
+       "sellers": 0,
+       "sells": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buyers": 1,
+       "buys": 1,
+       "sellers": 0,
+       "sells": 0,
+       "unique_traders": 1
+      },
+      "h6": {
+       "buyers": 0,
+       "buys": 0,
+       "sellers": 0,
+       "sells": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buyers": 0,
+       "buys": 0,
+       "sellers": 0,
+       "sells": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buyers": 0,
+       "buys": 0,
+       "sellers": 0,
+       "sells": 0,
+       "unique_traders": 0
+      },
+      "m5": {
+       "buyers": 0,
+       "buys": 0,
+       "sellers": 0,
+       "sells": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "h1": "0.0",
+      "h24": "5.0158103098",
+      "h6": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "m5": "0.0"
+     }
+    },
+    "id": "solana_3UKp5zpzCZsEyDRxBPSTcBihJ9PcEU7xh3yicvgmeVcQ",
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_CYPHuMmCL1GxJWa2tsPhLKykC7GrHJTCHwbXD4g5uawK",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "raydium",
+       "type": "dex"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ",
+       "type": "token"
+      }
+     }
+    },
+    "type": "pool"
+   }
+  ]
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T05:08:10Z",
+ "id": "gt_pools",
+ "label": "CoinGecko onchain top pools for the token",
+ "method": "GET",
+ "notes": "",
+ "request": null,
+ "sha256": "ba1a23324c2bcb5c648a7e89d1f5b48354f340a5e24a5d830db002d8f73a6644",
+ "status": "ok",
+ "subject": "EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ",
+ "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ/pools"
+}

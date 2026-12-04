@@ -1,0 +1,52 @@
+{
+ "body": {
+  "data": {
+   "attributes": {
+    "address": "EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ",
+    "coingecko_coin_id": null,
+    "decimals": 6,
+    "fdv_usd": "2020.6504721409",
+    "image_url": "https://assets.geckoterminal.com/8f3maazux89kz6vejq3w1coauj44",
+    "launchpad_details": {
+     "completed": true,
+     "completed_at": "2026-09-18T21:10:02.000Z",
+     "graduation_percentage": 100.0,
+     "migrated_destination_pool_address": "3UKp5zpzCZsEyDRxBPSTcBihJ9PcEU7xh3yicvgmeVcQ"
+    },
+    "market_cap_usd": null,
+    "name": "CONTRACOIN",
+    "normalized_total_supply": "1000000000.0",
+    "price_usd": "0.000002020650472",
+    "symbol": "CONTRA",
+    "total_reserve_in_usd": "1508.4243421115365891781009136",
+    "total_supply": "1000000000000000.0",
+    "volume_usd": {
+     "h24": "5.0158103098"
+    }
+   },
+   "id": "solana_EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ",
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_3UKp5zpzCZsEyDRxBPSTcBihJ9PcEU7xh3yicvgmeVcQ",
+       "type": "pool"
+      }
+     ]
+    }
+   },
+   "type": "token"
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T05:08:10Z",
+ "id": "gt_token",
+ "label": "CoinGecko onchain token (GeckoTerminal)",
+ "method": "GET",
+ "notes": "",
+ "request": null,
+ "sha256": "e2974e3f25b6abff050145d213e0e882c33a8dc9eb302426dd76b30b373e9687",
+ "status": "ok",
+ "subject": "EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ",
+ "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ"
+}

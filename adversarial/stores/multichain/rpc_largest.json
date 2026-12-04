@@ -1,0 +1,83 @@
+{
+ "body": {
+  "result": {
+   "value": [
+    {
+     "amount": "1000000000000"
+    },
+    {
+     "amount": "1000000000000"
+    },
+    {
+     "amount": "1000000000000"
+    },
+    {
+     "amount": "1000000000000"
+    },
+    {
+     "amount": "1000000000000"
+    },
+    {
+     "amount": "1000000000000"
+    },
+    {
+     "amount": "1000000000000"
+    },
+    {
+     "amount": "1000000000000"
+    },
+    {
+     "amount": "1000000000000"
+    },
+    {
+     "amount": "1000000000000"
+    },
+    {
+     "amount": "1"
+    },
+    {
+     "amount": "1"
+    },
+    {
+     "amount": "1"
+    },
+    {
+     "amount": "1"
+    },
+    {
+     "amount": "1"
+    },
+    {
+     "amount": "1"
+    },
+    {
+     "amount": "1"
+    },
+    {
+     "amount": "1"
+    },
+    {
+     "amount": "1"
+    },
+    {
+     "amount": "1"
+    }
+   ]
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T03:00:00Z",
+ "id": "rpc_largest",
+ "label": "rpc",
+ "method": "POST",
+ "notes": "",
+ "request": {
+  "params": [
+   "TestMint1111111111111111111111111111111111"
+  ]
+ },
+ "sha256": "43193cbf0f48dd417966522e4b4b0ab17709d3d754abef5bb7ddfdd8a6c1e82f",
+ "status": "ok",
+ "subject": "",
+ "url": "https://api.mainnet-beta.solana.com"
+}

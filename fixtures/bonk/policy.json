@@ -1,0 +1,29 @@
+{
+ "body": {
+  "_units": {
+   "max_price_gap_pct": "pct",
+   "max_spread_minutes": "plain",
+   "max_vol_to_liq": "ratio",
+   "min_liq_to_mcap_pct": "pct",
+   "min_pool_age_days": "days",
+   "top10_max_pct": "pct"
+  },
+  "max_price_gap_pct": 5.0,
+  "max_spread_minutes": 60.0,
+  "max_vol_to_liq": 20.0,
+  "min_liq_to_mcap_pct": 1.0,
+  "min_pool_age_days": 7.0,
+  "top10_max_pct": 30.0
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T04:13:35Z",
+ "id": "policy",
+ "label": "Red-flag rules used by Receipts",
+ "method": "GET",
+ "notes": "",
+ "request": null,
+ "sha256": "698eb9bb7aa3cdcd1ceee217f47b06010d62007c2caaa3bc4113d8daf6177a02",
+ "status": "ok",
+ "subject": "",
+ "url": "receipts/policy.py"
+}

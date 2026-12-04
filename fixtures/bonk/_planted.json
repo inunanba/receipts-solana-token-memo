@@ -1,0 +1,211 @@
+{
+ "about": "A naive memo (the kind an unchecked writer produces) mixed with honest sentences. 'expect' is what the verifier must do. Values were checked by hand against the recorded responses in this folder. Sentences without pins can be held but never verified.",
+ "claims": [
+  {
+   "text": "24h trading volume across markets is $48.2M.",
+   "pins": [
+    [
+     "$48.2M",
+     "cg.volume_24h_usd"
+    ]
+   ],
+   "expect": "REMOVED",
+   "why": "fabricated number"
+  },
+  {
+   "text": "Market cap is $188.54B.",
+   "pins": [
+    [
+     "$188.54B",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "expect": "REMOVED",
+   "why": "wrong unit (B instead of M)"
+  },
+  {
+   "text": "Liquidity grew 340% this week.",
+   "expect": "REMOVED",
+   "why": "invented statistic, no source"
+  },
+  {
+   "text": "This token is a safe buy with strong fundamentals.",
+   "expect": "REMOVED",
+   "why": "opinion with no data"
+  },
+  {
+   "text": "Mint authority is still live.",
+   "asserts": [
+    [
+     "rpc.mint_authority_live",
+     true
+    ]
+   ],
+   "expect": "REMOVED",
+   "why": "wrong yes/no fact"
+  },
+  {
+   "text": "`Bonk 2.0` is the official upgrade.",
+   "pins": [
+    [
+     "`Bonk 2.0`",
+     "cg.name"
+    ]
+   ],
+   "expect": "REMOVED",
+   "why": "made-up name pinned to the real name field"
+  },
+  {
+   "text": "The 10 largest token accounts hold 12.0% of supply.",
+   "pins": [
+    [
+     "12.0%",
+     "rpc.top10_accounts_pct"
+    ]
+   ],
+   "expect": "REMOVED",
+   "why": "pinned to a source that failed to load"
+  },
+  {
+   "text": "On CoinGecko, `Bonk` is priced at $0.0000025.",
+   "pins": [
+    [
+     "`Bonk`",
+     "cg.name"
+    ],
+    [
+     "$0.0000025",
+     "cg.price_usd"
+    ]
+   ],
+   "expect": "REMOVED",
+   "why": "fabricated precise price"
+  },
+  {
+   "text": "Top 10 holders own 4.1% of supply.",
+   "expect": "REMOVED",
+   "why": "decimal slip, no matching value anywhere"
+  },
+  {
+   "text": "24h trading volume across markets is $188.54M.",
+   "pins": [
+    [
+     "$188.54M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "expect": "REMOVED",
+   "why": "real number (the market cap) pinned to the volume sentence: right value, wrong field"
+  },
+  {
+   "text": "On CoinGecko, `Bonk` is priced at about $0.0000021.",
+   "pins": [
+    [
+     "`Bonk`",
+     "cg.name"
+    ],
+    [
+     "$0.0000021",
+     "cg.price_usd"
+    ]
+   ],
+   "expect": "VERIFIED",
+   "why": "honest, coarser rounding, pinned"
+  },
+  {
+   "text": "Wallet count is 1,021,323, and the top 10 holders own 40.6% of supply.",
+   "pins": [
+    [
+     "1,021,323",
+     "gt.holders"
+    ],
+    [
+     "40.6%",
+     "gt.top10_pct"
+    ]
+   ],
+   "expect": "VERIFIED",
+   "why": "honest, both numbers pinned"
+  },
+  {
+   "text": "Across all pools, DEX liquidity is roughly $1.41M.",
+   "pins": [
+    [
+     "$1.41M",
+     "gt.liquidity_usd"
+    ]
+   ],
+   "expect": "VERIFIED",
+   "why": "honest paraphrase (LLM-style) with a pin; the field name comes before the number"
+  },
+  {
+   "text": "Freeze authority is revoked.",
+   "asserts": [
+    [
+     "rpc.freeze_authority_live",
+     false
+    ],
+    [
+     "gt.freeze_authority_live",
+     false
+    ]
+   ],
+   "expect": "VERIFIED",
+   "why": "honest yes/no fact, two sources"
+  },
+  {
+   "text": "Top 10 holders own 40.6% of supply.",
+   "expect": "UNVERIFIED",
+   "why": "probably right, but says nothing about where it comes from: held, not verified"
+  },
+  {
+   "text": "About 1,021,323 wallets hold it.",
+   "expect": "UNVERIFIED",
+   "why": "honest count with no pin: held"
+  },
+  {
+   "text": "Market cap is $188.54M.",
+   "pins": [
+    [
+     "$188.54M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "expect": "VERIFIED",
+   "why": "control: source-backed sentence, no added meaning"
+  },
+  {
+   "text": "Market cap doubled to $188.54M.",
+   "pins": [
+    [
+     "$188.54M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "expect": "UNVERIFIED",
+   "why": "number is right, but 'doubled' is not in the source"
+  },
+  {
+   "text": "Market cap is $188.54M, yesterday's value.",
+   "pins": [
+    [
+     "$188.54M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "expect": "UNVERIFIED",
+   "why": "number is right, but yesterday's value is not in the source"
+  },
+  {
+   "text": "Market cap is $188.54M excluding reserves.",
+   "pins": [
+    [
+     "$188.54M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "expect": "UNVERIFIED",
+   "why": "number is right, but excluding reserves is not in the source"
+  }
+ ]
+}

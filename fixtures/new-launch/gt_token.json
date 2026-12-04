@@ -1,0 +1,45 @@
+{
+ "body": {
+  "data": {
+   "attributes": {
+    "address": "4p7AMdFcxvSL2mZ39iGmNA6QxPtqNP72EuHT1oZnbonk",
+    "coingecko_coin_id": null,
+    "decimals": 6,
+    "fdv_usd": null,
+    "image_url": "https://assets.geckoterminal.com/g3g79zj2y0u29dus1nuu47red7ib",
+    "market_cap_usd": null,
+    "name": "Lutnick Microphone",
+    "normalized_total_supply": "0.0",
+    "price_usd": "0.08314364974",
+    "symbol": "LUTMIC",
+    "total_reserve_in_usd": null,
+    "total_supply": null,
+    "volume_usd": {
+     "h24": null
+    }
+   },
+   "id": "solana_4p7AMdFcxvSL2mZ39iGmNA6QxPtqNP72EuHT1oZnbonk",
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_Ue2QzDBoNb4Pj5YcWSfwLq9sxpeSUHJFB6PwUMVqWqk",
+       "type": "pool"
+      }
+     ]
+    }
+   },
+   "type": "token"
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T03:29:53Z",
+ "id": "gt_token",
+ "label": "CoinGecko onchain token (GeckoTerminal)",
+ "method": "GET",
+ "notes": "",
+ "request": null,
+ "sha256": "76c3b448127f8419f0acd3295ae61ff63a56854e39fc615ce0e292022181aaa7",
+ "status": "ok",
+ "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4p7AMdFcxvSL2mZ39iGmNA6QxPtqNP72EuHT1oZnbonk"
+}

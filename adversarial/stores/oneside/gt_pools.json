@@ -1,0 +1,36 @@
+{
+ "body": {
+  "data": [
+   {
+    "attributes": {
+     "name": "TST / SOL",
+     "pool_created_at": "2026-11-01T03:00:00Z",
+     "reserve_in_usd": "300000"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_TestMint1111111111111111111111111111111111"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_SOLmint"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T03:00:00Z",
+ "id": "gt_pools",
+ "label": "gt",
+ "method": "GET",
+ "notes": "",
+ "request": null,
+ "sha256": "af36f39935a3ab0d3b0c5c95e62ce180dc40ec160bd3204112de169d8265672b",
+ "status": "ok",
+ "subject": "",
+ "url": "https://api.geckoterminal.com/x/pools"
+}

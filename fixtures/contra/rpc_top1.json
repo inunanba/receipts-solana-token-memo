@@ -1,0 +1,75 @@
+{
+ "body": {
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.3.0-beta.2",
+    "slot": 476848075
+   },
+   "value": [
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "transferFeeAmount",
+           "state": {
+            "withheldAmount": 0
+           }
+          }
+         ],
+         "isNative": false,
+         "mint": "EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ",
+         "owner": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "748076113424160",
+          "decimals": 6,
+          "uiAmount": 748076113.42416,
+          "uiAmountString": "748076113.42416"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 178
+      },
+      "executable": false,
+      "lamports": 1554480,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709551615,
+      "space": 178
+     },
+     "pubkey": "HCCrMhQEkDMoPsDcGVKYrSFfqkFec2knTHy7zowWvUi9"
+    }
+   ]
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T05:08:25Z",
+ "id": "rpc_top1",
+ "label": "Solana RPC getTokenAccountsByOwner (biggest holder, this mint)",
+ "method": "POST",
+ "notes": "",
+ "request": {
+  "id": 1,
+  "jsonrpc": "2.0",
+  "method": "getTokenAccountsByOwner",
+  "params": [
+   "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+   {
+    "mint": "EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ"
+   },
+   {
+    "encoding": "jsonParsed"
+   }
+  ]
+ },
+ "sha256": "6381d4efaacf4d75cd33b239d46f842a81245ca7ba960a3c45dcdecccb53b57c",
+ "status": "ok",
+ "subject": "EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ",
+ "url": "https://api.mainnet-beta.solana.com"
+}

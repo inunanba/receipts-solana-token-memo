@@ -1,0 +1,65 @@
+{
+ "body": {
+  "data": {
+   "attributes": {
+    "address": "4p7AMdFcxvSL2mZ39iGmNA6QxPtqNP72EuHT1oZnbonk",
+    "banner_image_url": null,
+    "categories": [
+     "Pump Fun"
+    ],
+    "coingecko_coin_id": null,
+    "decimals": 6,
+    "description": "Howard Lutnick's appearance before a Senate panel is scheduled for December 17, bringing renewed attention to congressional oversight.",
+    "developer_address": null,
+    "developer_holding_percentage": null,
+    "discord_url": null,
+    "farcaster_url": null,
+    "freeze_authority": null,
+    "gt_category_ids": [
+     "pump-fun"
+    ],
+    "gt_score": null,
+    "gt_score_details": {
+     "creation": 0.0,
+     "holders": 0.0,
+     "info": 0.0,
+     "pool": 0.0,
+     "transaction": 0.0
+    },
+    "gt_verified": false,
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": null
+    },
+    "image": {
+     "large": "https://assets.geckoterminal.com/g3g79zj2y0u29dus1nuu47red7ib",
+     "small": "https://assets.geckoterminal.com/j3lokcru4l295zf2wt9barfk64pw",
+     "thumb": "https://assets.geckoterminal.com/6jznofsq95ymd30rk0dvf1qga0u0"
+    },
+    "image_url": "https://assets.geckoterminal.com/g3g79zj2y0u29dus1nuu47red7ib",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "mint_authority": null,
+    "name": "Lutnick Microphone",
+    "symbol": "LUTMIC",
+    "telegram_handle": null,
+    "twitter_handle": null,
+    "websites": [],
+    "zora_url": null
+   },
+   "id": "solana_4p7AMdFcxvSL2mZ39iGmNA6QxPtqNP72EuHT1oZnbonk",
+   "type": "token"
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T03:29:53Z",
+ "id": "gt_info",
+ "label": "CoinGecko onchain token info: holders, authorities, score",
+ "method": "GET",
+ "notes": "",
+ "request": null,
+ "sha256": "6672b826e1957d1999f361589de284da4489cb8a56b51fd8580bcba2761683b5",
+ "status": "ok",
+ "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4p7AMdFcxvSL2mZ39iGmNA6QxPtqNP72EuHT1oZnbonk/info"
+}

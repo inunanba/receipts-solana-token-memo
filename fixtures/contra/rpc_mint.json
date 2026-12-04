@@ -1,0 +1,92 @@
+{
+ "body": {
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.4.2",
+    "slot": 476848066
+   },
+   "value": {
+    "data": {
+     "parsed": {
+      "info": {
+       "decimals": 6,
+       "extensions": [
+        {
+         "extension": "metadataPointer",
+         "state": {
+          "authority": null,
+          "metadataAddress": "EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ"
+         }
+        },
+        {
+         "extension": "transferFeeConfig",
+         "state": {
+          "newerTransferFee": {
+           "epoch": 1037,
+           "maximumFee": 1000000000000000,
+           "transferFeeBasisPoints": 300
+          },
+          "olderTransferFee": {
+           "epoch": 1037,
+           "maximumFee": 1000000000000000,
+           "transferFeeBasisPoints": 300
+          },
+          "transferFeeConfigAuthority": "5KXDF6QnqhBj72hDtJNkkpFaQVUfbFXNybMsp3DiK6tD",
+          "withdrawWithheldAuthority": "5KXDF6QnqhBj72hDtJNkkpFaQVUfbFXNybMsp3DiK6tD",
+          "withheldAmount": 411429009240
+         }
+        },
+        {
+         "extension": "tokenMetadata",
+         "state": {
+          "additionalMetadata": [],
+          "mint": "EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ",
+          "name": "CONTRACOIN",
+          "symbol": "CONTRA",
+          "updateAuthority": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+          "uri": "https://gateway.irys.xyz/scdCpAevSGGTSCMetShyNEeTQVSSU47qXrbW4VJyv4z"
+         }
+        }
+       ],
+       "freezeAuthority": null,
+       "isInitialized": true,
+       "mintAuthority": null,
+       "supply": "999999999999999"
+      },
+      "type": "mint"
+     },
+     "program": "spl-token-2022",
+     "space": 514
+    },
+    "executable": false,
+    "lamports": 3261360,
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "rentEpoch": 18446744073709551615,
+    "space": 514
+   }
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T05:08:24Z",
+ "id": "rpc_mint",
+ "label": "Solana RPC getAccountInfo (mint account)",
+ "method": "POST",
+ "notes": "",
+ "request": {
+  "id": 1,
+  "jsonrpc": "2.0",
+  "method": "getAccountInfo",
+  "params": [
+   "EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ",
+   {
+    "encoding": "jsonParsed"
+   }
+  ]
+ },
+ "sha256": "82003d5f49c8e7507cd54eaef4c2155c5ff82da7b62f4af5f139ce2dcf992a80",
+ "status": "ok",
+ "subject": "EbkoPUqqDvScXC9Zt62FWhJNzSGjaWMZKhYnqZQafYeJ",
+ "url": "https://api.mainnet-beta.solana.com"
+}

@@ -1,0 +1,29 @@
+{
+ "body": {
+  "data": {
+   "attributes": {
+    "address": "SomeOtherMint2222222222222222222222222222222",
+    "fdv_usd": "10000000",
+    "name": "Test Token",
+    "normalized_total_supply": "20000000.0",
+    "price_usd": "0.501",
+    "symbol": "TST",
+    "total_reserve_in_usd": "500000",
+    "volume_usd": {
+     "h24": "400000"
+    }
+   }
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T03:00:00Z",
+ "id": "gt_token",
+ "label": "gt",
+ "method": "GET",
+ "notes": "",
+ "request": null,
+ "sha256": "283a1f799ec4cc7edb319a1bacde3b8e81b76035470646fd53ff6cfccd8bd035",
+ "status": "ok",
+ "subject": "",
+ "url": "https://api.geckoterminal.com/x"
+}

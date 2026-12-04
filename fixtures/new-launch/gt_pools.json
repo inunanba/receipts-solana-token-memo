@@ -1,0 +1,115 @@
+{
+ "body": {
+  "data": [
+   {
+    "attributes": {
+     "address": "Ue2QzDBoNb4Pj5YcWSfwLq9sxpeSUHJFB6PwUMVqWqk",
+     "base_token_price_native_currency": "0.00116868141204143",
+     "base_token_price_quote_token": "0.001168681412",
+     "base_token_price_usd": "0.08062653868",
+     "fdv_usd": null,
+     "market_cap_usd": null,
+     "name": "LUTMIC / SOL",
+     "pool_created_at": "2026-12-03T03:28:29Z",
+     "price_change_percentage": {
+      "h1": "5.34",
+      "h24": "5.34",
+      "h6": "5.34",
+      "m15": "5.344",
+      "m30": "5.344",
+      "m5": "5.34"
+     },
+     "quote_token_price_base_token": "855.665187875",
+     "quote_token_price_native_currency": "1.0",
+     "quote_token_price_usd": "71.027806465777110470963660520122421102202973382",
+     "reserve_in_usd": "94115.8373",
+     "token_price_usd": "0.08062653868",
+     "transactions": {
+      "h1": {
+       "buyers": 32,
+       "buys": 32,
+       "sellers": 5,
+       "sells": 5,
+       "unique_traders": 32
+      },
+      "h24": {
+       "buyers": 32,
+       "buys": 32,
+       "sellers": 5,
+       "sells": 5,
+       "unique_traders": 32
+      },
+      "h6": {
+       "buyers": 32,
+       "buys": 32,
+       "sellers": 5,
+       "sells": 5,
+       "unique_traders": 32
+      },
+      "m15": {
+       "buyers": 32,
+       "buys": 32,
+       "sellers": 5,
+       "sells": 5,
+       "unique_traders": 32
+      },
+      "m30": {
+       "buyers": 32,
+       "buys": 32,
+       "sellers": 5,
+       "sells": 5,
+       "unique_traders": 32
+      },
+      "m5": {
+       "buyers": 32,
+       "buys": 32,
+       "sellers": 5,
+       "sells": 5,
+       "unique_traders": 32
+      }
+     },
+     "volume_usd": {
+      "h1": "3132.7025082685",
+      "h24": "3132.7025082685",
+      "h6": "3132.7025082685",
+      "m15": "3132.7025082685",
+      "m30": "3132.7025082685",
+      "m5": "3132.7025082685"
+     }
+    },
+    "id": "solana_Ue2QzDBoNb4Pj5YcWSfwLq9sxpeSUHJFB6PwUMVqWqk",
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_4p7AMdFcxvSL2mZ39iGmNA6QxPtqNP72EuHT1oZnbonk",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "pumpswap",
+       "type": "dex"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     }
+    },
+    "type": "pool"
+   }
+  ]
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T03:29:53Z",
+ "id": "gt_pools",
+ "label": "CoinGecko onchain top pools for the token",
+ "method": "GET",
+ "notes": "",
+ "request": null,
+ "sha256": "2de64f1c9fdaf79da20ade1e5e9616ed34d7e2b282215a25dcad1ae36f0e9ec1",
+ "status": "ok",
+ "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4p7AMdFcxvSL2mZ39iGmNA6QxPtqNP72EuHT1oZnbonk/pools"
+}

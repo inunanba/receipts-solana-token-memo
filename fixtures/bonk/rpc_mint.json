@@ -1,0 +1,54 @@
+{
+ "body": {
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.4.2",
+    "slot": 476832635
+   },
+   "value": {
+    "data": {
+     "parsed": {
+      "info": {
+       "decimals": 5,
+       "freezeAuthority": null,
+       "isInitialized": true,
+       "mintAuthority": null,
+       "supply": "8799426389387749403"
+      },
+      "type": "mint"
+     },
+     "program": "spl-token",
+     "space": 82
+    },
+    "executable": false,
+    "lamports": 1092343898134,
+    "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "rentEpoch": 18446744073709551615,
+    "space": 82
+   }
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T04:13:21Z",
+ "id": "rpc_mint",
+ "label": "Solana RPC getAccountInfo (mint account)",
+ "method": "POST",
+ "notes": "",
+ "request": {
+  "id": 1,
+  "jsonrpc": "2.0",
+  "method": "getAccountInfo",
+  "params": [
+   "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   {
+    "encoding": "jsonParsed"
+   }
+  ]
+ },
+ "sha256": "8f69d1877aec392d066550450e2341b4486cf3d0131973a2f7ae941b40309ded",
+ "status": "ok",
+ "subject": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+ "url": "https://api.mainnet-beta.solana.com"
+}

@@ -1,0 +1,73 @@
+{
+ "body": {
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.4.2",
+    "slot": 476820515
+   },
+   "value": {
+    "data": {
+     "parsed": {
+      "info": {
+       "decimals": 6,
+       "extensions": [
+        {
+         "extension": "metadataPointer",
+         "state": {
+          "authority": null,
+          "metadataAddress": "4p7AMdFcxvSL2mZ39iGmNA6QxPtqNP72EuHT1oZnbonk"
+         }
+        },
+        {
+         "extension": "tokenMetadata",
+         "state": {
+          "additionalMetadata": [],
+          "mint": "4p7AMdFcxvSL2mZ39iGmNA6QxPtqNP72EuHT1oZnbonk",
+          "name": "Lutnick Microphone",
+          "symbol": "LUTMIC",
+          "updateAuthority": null,
+          "uri": "https://ipfs.io/ipfs/QmPEyFDgrVpXhSyuNFdc5An5JdTTTkUZQK2z75z53phEz6"
+         }
+        }
+       ],
+       "freezeAuthority": null,
+       "isInitialized": true,
+       "mintAuthority": null,
+       "supply": "600000000000"
+      },
+      "type": "mint"
+     },
+     "program": "spl-token-2022",
+     "space": 409
+    },
+    "executable": false,
+    "lamports": 2727960,
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "rentEpoch": 18446744073709551615,
+    "space": 409
+   }
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T03:29:53Z",
+ "id": "rpc_mint",
+ "label": "Solana RPC getAccountInfo (mint account)",
+ "method": "POST",
+ "notes": "",
+ "request": {
+  "id": 1,
+  "jsonrpc": "2.0",
+  "method": "getAccountInfo",
+  "params": [
+   "4p7AMdFcxvSL2mZ39iGmNA6QxPtqNP72EuHT1oZnbonk",
+   {
+    "encoding": "jsonParsed"
+   }
+  ]
+ },
+ "sha256": "f77456501f2ac5f4ebb5b11f78574f18d41b1c9663e66c7f34adde44a288f5da",
+ "status": "ok",
+ "url": "https://api.mainnet-beta.solana.com"
+}

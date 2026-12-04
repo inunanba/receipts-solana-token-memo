@@ -1,0 +1,54 @@
+{
+ "body": {
+  "data": {
+   "attributes": {
+    "address": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+    "coingecko_coin_id": "paypal-usd",
+    "decimals": 6,
+    "fdv_usd": "718577387.728787",
+    "image_url": "https://coin-images.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788",
+    "market_cap_usd": "2309993710.19792",
+    "name": "PayPal USD",
+    "normalized_total_supply": "719003849.95902",
+    "price_usd": "0.9994068707",
+    "symbol": "PYUSD",
+    "total_reserve_in_usd": "22133184.3926258959390929319792136367594032180377674934966887999145196767883707704142901821226420219486888706275",
+    "total_supply": "719003849959020.0",
+    "volume_usd": {
+     "h24": "8689846.70980676"
+    }
+   },
+   "id": "solana_2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
+       "type": "pool"
+      },
+      {
+       "id": "solana_9R9nmGDRdLLwWjc9raRjaRoZZNXiXQBEPGFRj6SfSkPQ",
+       "type": "pool"
+      },
+      {
+       "id": "solana_FXPopoKVLHeXonysHMEonZZJ4nsUdFqr4RpFuAvLUvFB",
+       "type": "pool"
+      }
+     ]
+    }
+   },
+   "type": "token"
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T04:13:39Z",
+ "id": "gt_token",
+ "label": "CoinGecko onchain token (GeckoTerminal)",
+ "method": "GET",
+ "notes": "",
+ "request": null,
+ "sha256": "0415c90e8968b91884820b507029c0aa1a44b05b7b26e779413c9be1447c38d7",
+ "status": "ok",
+ "subject": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+ "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+}

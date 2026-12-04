@@ -1,0 +1,30 @@
+{
+ "body": {
+  "data": {
+   "attributes": {
+    "address": "TestMint1111111111111111111111111111111111",
+    "freeze_authority": "no",
+    "gt_score": 50.0,
+    "holders": {
+     "count": 4321,
+     "distribution_percentage": {
+      "top_10": "12.5"
+     }
+    },
+    "is_honeypot": "no",
+    "mint_authority": "no"
+   }
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T03:00:00Z",
+ "id": "gt_info",
+ "label": "gt",
+ "method": "GET",
+ "notes": "",
+ "request": null,
+ "sha256": "bf4d93f0cb76dfd4c88d48c5d73bc27fe9c71de4dfe5300b8109550dbd2ccefa",
+ "status": "ok",
+ "subject": "",
+ "url": "https://api.geckoterminal.com/x/info"
+}

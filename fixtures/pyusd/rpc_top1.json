@@ -1,0 +1,84 @@
+{
+ "body": {
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.3.0-beta.2",
+    "slot": 476832723
+   },
+   "value": [
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          },
+          {
+           "extension": "transferFeeAmount",
+           "state": {
+            "withheldAmount": 0
+           }
+          },
+          {
+           "extension": "transferHookAccount",
+           "state": {
+            "transferring": false
+           }
+          }
+         ],
+         "isNative": false,
+         "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+         "owner": "5gUuDFHswKi2QMA1qJHf6FEVhNCrHnyAdfWniMaUUPE4",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "393571705253644",
+          "decimals": 6,
+          "uiAmount": 393571705.253644,
+          "uiAmountString": "393571705.253644"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 187
+      },
+      "executable": false,
+      "lamports": 2192400,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709551615,
+      "space": 187
+     },
+     "pubkey": "47od2TPRvqJipfPVWZdyenLEngPw8hC36nDxiLyvGsEP"
+    }
+   ]
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T04:13:41Z",
+ "id": "rpc_top1",
+ "label": "Solana RPC getTokenAccountsByOwner (biggest holder, this mint)",
+ "method": "POST",
+ "notes": "",
+ "request": {
+  "id": 1,
+  "jsonrpc": "2.0",
+  "method": "getTokenAccountsByOwner",
+  "params": [
+   "5gUuDFHswKi2QMA1qJHf6FEVhNCrHnyAdfWniMaUUPE4",
+   {
+    "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+   },
+   {
+    "encoding": "jsonParsed"
+   }
+  ]
+ },
+ "sha256": "a97afa5de30ef54708079a492e441177be6603b5f8bc3f0ce7fd1c400a428588",
+ "status": "ok",
+ "subject": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+ "url": "https://api.mainnet-beta.solana.com"
+}

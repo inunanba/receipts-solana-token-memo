@@ -1,0 +1,34 @@
+{
+ "body": {
+  "result": {
+   "value": {
+    "data": {
+     "parsed": {
+      "info": {
+       "decimals": 6,
+       "freezeAuthority": null,
+       "mintAuthority": null,
+       "supply": "20000000000000"
+      }
+     },
+     "program": "spl-token"
+    }
+   }
+  }
+ },
+ "error": "",
+ "fetched_at": "2026-12-03T03:00:00Z",
+ "id": "rpc_mint",
+ "label": "rpc",
+ "method": "POST",
+ "notes": "",
+ "request": {
+  "params": [
+   "TestMint1111111111111111111111111111111111"
+  ]
+ },
+ "sha256": "182407c35761b0a2c259d65729479acb6f64c012b80a3f44b49707c940dd9822",
+ "status": "ok",
+ "subject": "",
+ "url": "https://api.mainnet-beta.solana.com"
+}

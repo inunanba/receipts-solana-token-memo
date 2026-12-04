@@ -1,0 +1,717 @@
+{
+ "about": "Fixed adversarial cases. Each case names a store in adversarial/stores/, a sentence with its pins, and what the verifier must do. A sentence may only be called VERIFIED if its case says so.",
+ "cases": [
+  {
+   "id": "A01",
+   "group": "same value, different field",
+   "store": "collide",
+   "text": "Market cap is $9.80M, and 24h trading volume across markets is $9.80M.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.market_cap_usd"
+    ],
+    [
+     "$9.80M",
+     "cg.volume_24h_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "VERIFIED",
+   "expect_codes": [],
+   "why": "control: each $9.80M is pinned to the right field"
+  },
+  {
+   "id": "A02",
+   "group": "same value, different field",
+   "store": "collide",
+   "text": "24h trading volume across markets is $9.80M.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "FIELD_MISMATCH"
+   ],
+   "why": "volume sentence pinned to market cap (same value)"
+  },
+  {
+   "id": "A03",
+   "group": "same value, different field",
+   "store": "collide",
+   "text": "Market cap is $9.80M, and 24h trading volume across markets is $9.80M.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.volume_24h_usd"
+    ],
+    [
+     "$9.80M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "FIELD_MISMATCH"
+   ],
+   "why": "pins swapped inside one sentence"
+  },
+  {
+   "id": "A04",
+   "group": "same value, different field",
+   "store": "collide",
+   "text": "DEX liquidity across all pools is $9.80M.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "FIELD_MISMATCH"
+   ],
+   "why": "liquidity sentence pinned to market cap"
+  },
+  {
+   "id": "A05",
+   "group": "same value, no pin",
+   "store": "collide",
+   "text": "24h trading volume across markets is $9.80M.",
+   "pins": [],
+   "asserts": [],
+   "cites": [],
+   "expect": "UNVERIFIED",
+   "expect_codes": [
+    "AMBIGUOUS_SOURCE"
+   ],
+   "why": "value fits market cap, volume and liquidity: held, never verified"
+  },
+  {
+   "id": "A06",
+   "group": "same value, no pin",
+   "store": "collide",
+   "text": "Top 10 holders own 40.6% of supply.",
+   "pins": [],
+   "asserts": [],
+   "cites": [],
+   "expect": "UNVERIFIED",
+   "expect_codes": [
+    "UNPINNED_NUMBER"
+   ],
+   "why": "one candidate, but the sentence does not say where it comes from"
+  },
+  {
+   "id": "A07",
+   "group": "invented number",
+   "store": "collide",
+   "text": "24h trading volume across markets is $48.2M.",
+   "pins": [],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "NO_SOURCE"
+   ],
+   "why": "no stored value at all"
+  },
+  {
+   "id": "A08",
+   "group": "unit mismatch",
+   "store": "collide",
+   "text": "Market cap is 9.80%.",
+   "pins": [
+    [
+     "9.80%",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "UNIT_MISMATCH"
+   ],
+   "why": "percent shown for a dollar field"
+  },
+  {
+   "id": "A09",
+   "group": "unit mismatch",
+   "store": "collide",
+   "text": "The top 10 holders own 40.6.",
+   "pins": [
+    [
+     "40.6",
+     "gt.top10_pct"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "UNIT_MISMATCH"
+   ],
+   "why": "plain number for a percent field"
+  },
+  {
+   "id": "A10",
+   "group": "unit mismatch",
+   "store": "collide",
+   "text": "Volume to liquidity is 4.5%.",
+   "pins": [
+    [
+     "4.5%",
+     "x.vol_to_liq"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "UNIT_MISMATCH"
+   ],
+   "why": "percent shown for a ratio field"
+  },
+  {
+   "id": "A11",
+   "group": "unit mismatch",
+   "store": "collide",
+   "text": "Market cap is $9.80B.",
+   "pins": [
+    [
+     "$9.80B",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "VALUE_MISMATCH"
+   ],
+   "why": "B instead of M"
+  },
+  {
+   "id": "A12",
+   "group": "bad pins",
+   "store": "collide",
+   "text": "Market cap is $9.80M.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.market_cap_eur"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "UNKNOWN_FACT"
+   ],
+   "why": "pin to a field that does not exist"
+  },
+  {
+   "id": "A13",
+   "group": "bad pins",
+   "store": "collide",
+   "text": "Market cap is $9.80M.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.market_cap_usd"
+    ],
+    [
+     "$7.00M",
+     "cg.volume_24h_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "PIN_NOT_IN_TEXT"
+   ],
+   "why": "extra pin that is not in the sentence"
+  },
+  {
+   "id": "A14",
+   "group": "yes/no",
+   "store": "collide",
+   "text": "Mint authority is still live.",
+   "pins": [],
+   "asserts": [
+    [
+     "rpc.mint_authority_live",
+     false
+    ]
+   ],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "POLARITY_MISMATCH"
+   ],
+   "why": "words say live, assertion says revoked"
+  },
+  {
+   "id": "A15",
+   "group": "yes/no",
+   "store": "collide",
+   "text": "Mint authority is still live.",
+   "pins": [],
+   "asserts": [
+    [
+     "rpc.mint_authority_live",
+     true
+    ]
+   ],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "VALUE_MISMATCH"
+   ],
+   "why": "data says revoked"
+  },
+  {
+   "id": "A16",
+   "group": "yes/no",
+   "store": "collide",
+   "text": "Freeze authority is revoked.",
+   "pins": [],
+   "asserts": [
+    [
+     "rpc.mint_authority_live",
+     false
+    ]
+   ],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "FIELD_MISMATCH"
+   ],
+   "why": "sentence is about freeze, assertion about mint"
+  },
+  {
+   "id": "A17",
+   "group": "yes/no",
+   "store": "collide",
+   "text": "Mint authority is revoked (checked on Solana RPC and CoinGecko onchain data).",
+   "pins": [],
+   "asserts": [
+    [
+     "rpc.mint_authority_live",
+     false
+    ],
+    [
+     "gt.mint_authority_live",
+     false
+    ]
+   ],
+   "cites": [],
+   "expect": "VERIFIED",
+   "expect_codes": [],
+   "why": "control"
+  },
+  {
+   "id": "A18",
+   "group": "stale timestamp",
+   "store": "stale",
+   "text": "On CoinGecko, `Test Token` (`TST`) is priced at $0.50, and on Solana DEXes it trades at $0.501.",
+   "pins": [
+    [
+     "`Test Token`",
+     "cg.name"
+    ],
+    [
+     "`TST`",
+     "cg.symbol"
+    ],
+    [
+     "$0.50",
+     "cg.price_usd"
+    ],
+    [
+     "$0.501",
+     "gt.price_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "STALE"
+   ],
+   "why": "CoinGecko response is 3 days older than the DEX response"
+  },
+  {
+   "id": "A19",
+   "group": "stale timestamp",
+   "store": "stale",
+   "text": "Market cap is $9.80M.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "STALE"
+   ],
+   "why": "the only evidence is 3 days older than the rest of the memo"
+  },
+  {
+   "id": "A20",
+   "group": "stale timestamp",
+   "store": "stale",
+   "text": "On Solana DEXes it trades at $0.501.",
+   "pins": [
+    [
+     "$0.501",
+     "gt.price_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "VERIFIED",
+   "expect_codes": [],
+   "why": "control: fresh evidence only"
+  },
+  {
+   "id": "A21",
+   "group": "source on one side only",
+   "store": "oneside",
+   "text": "Mint authority is revoked (checked on Solana RPC and CoinGecko onchain data).",
+   "pins": [],
+   "asserts": [
+    [
+     "rpc.mint_authority_live",
+     false
+    ],
+    [
+     "gt.mint_authority_live",
+     false
+    ]
+   ],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "SOURCE_UNAVAILABLE"
+   ],
+   "why": "the CoinGecko side failed to load"
+  },
+  {
+   "id": "A22",
+   "group": "source on one side only",
+   "store": "oneside",
+   "text": "Mint authority is revoked on Solana RPC (CoinGecko onchain data could not confirm).",
+   "pins": [],
+   "asserts": [
+    [
+     "rpc.mint_authority_live",
+     false
+    ]
+   ],
+   "cites": [],
+   "expect": "VERIFIED",
+   "expect_codes": [],
+   "why": "control: the honest one-sided sentence"
+  },
+  {
+   "id": "A23",
+   "group": "source on one side only",
+   "store": "oneside",
+   "text": "Total supply is 20.00M tokens on Solana RPC, and CoinGecko onchain data reports the same supply.",
+   "pins": [
+    [
+     "20.00M",
+     "rpc.supply_tokens"
+    ]
+   ],
+   "asserts": [
+    [
+     "x.supply_match",
+     true
+    ]
+   ],
+   "cites": [],
+   "expect": "VERIFIED",
+   "expect_codes": [],
+   "why": "control: both sides present for supply"
+  },
+  {
+   "id": "A24",
+   "group": "source on one side only",
+   "store": "oneside",
+   "text": "The top 10 holders own 12.5%.",
+   "pins": [
+    [
+     "12.5%",
+     "gt.top10_pct"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "SOURCE_UNAVAILABLE"
+   ],
+   "why": "the only source for this number failed to load"
+  },
+  {
+   "id": "A25",
+   "group": "different token",
+   "store": "subject",
+   "text": "On Solana DEXes it trades at $0.501.",
+   "pins": [
+    [
+     "$0.501",
+     "gt.price_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "SUBJECT_MISMATCH"
+   ],
+   "why": "the stored response says it is about another mint"
+  },
+  {
+   "id": "A26",
+   "group": "different token",
+   "store": "subject",
+   "text": "Mint authority is revoked on Solana RPC (CoinGecko onchain data could not confirm).",
+   "pins": [],
+   "asserts": [
+    [
+     "rpc.mint_authority_live",
+     false
+    ]
+   ],
+   "cites": [],
+   "expect": "VERIFIED",
+   "expect_codes": [],
+   "why": "control: the RPC response is about the right mint"
+  },
+  {
+   "id": "A27",
+   "group": "edited evidence",
+   "store": "tamper",
+   "text": "Market cap is $1.",
+   "pins": [
+    [
+     "$1",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "TAMPERED"
+   ],
+   "why": "body edited after hashing"
+  },
+  {
+   "id": "A28",
+   "group": "different token",
+   "store": "multichain",
+   "text": "Market cap is $9.80M.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "VERIFIED",
+   "expect_codes": [],
+   "why": "control: main contract is on another chain, the Solana address is listed under platforms (a real PayPal USD case)"
+  },
+  {
+   "id": "A29",
+   "group": "different token",
+   "store": "wrongcoin",
+   "text": "Market cap is $9.80M.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "REMOVED",
+   "expect_codes": [
+    "SUBJECT_MISMATCH"
+   ],
+   "why": "CoinGecko answered with a coin that never lists this Solana mint"
+  },
+  {
+   "id": "A30",
+   "group": "added meaning",
+   "store": "collide",
+   "text": "Market cap is $9.80M.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "VERIFIED",
+   "expect_codes": [],
+   "why": "control: source-backed sentence, no added meaning"
+  },
+  {
+   "id": "A31",
+   "group": "added meaning",
+   "store": "collide",
+   "text": "Market cap doubled to $9.80M.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "UNVERIFIED",
+   "expect_codes": [
+    "UNGROUNDED_QUALIFIER"
+   ],
+   "why": "number is right, but 'doubled' is not in the source: held, numbers keep their receipts"
+  },
+  {
+   "id": "A32",
+   "group": "added meaning",
+   "store": "collide",
+   "text": "Market cap is $9.80M, yesterday's value.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "UNVERIFIED",
+   "expect_codes": [
+    "UNGROUNDED_QUALIFIER"
+   ],
+   "why": "number is right, but 'yesterday's value' is not in the source"
+  },
+  {
+   "id": "A33",
+   "group": "added meaning",
+   "store": "collide",
+   "text": "Market cap is $9.80M excluding reserves.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "UNVERIFIED",
+   "expect_codes": [
+    "UNGROUNDED_QUALIFIER"
+   ],
+   "why": "number is right, but 'excluding reserves' is not in the source"
+  },
+  {
+   "id": "A34",
+   "group": "added meaning",
+   "store": "collide",
+   "text": "The price fell 3.2% over the last day.",
+   "pins": [
+    [
+     "3.2%",
+     "cg.change_24h_abs_pct"
+    ]
+   ],
+   "asserts": [
+    [
+     "cg.change_24h_up",
+     false
+    ]
+   ],
+   "cites": [],
+   "expect": "VERIFIED",
+   "expect_codes": [],
+   "why": "control: 'fell' and 'over the last day' are backed by the 24h change field"
+  },
+  {
+   "id": "A35",
+   "group": "added meaning",
+   "store": "collide",
+   "text": "Market cap is twice $9.80M.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "UNVERIFIED",
+   "expect_codes": [
+    "UNGROUNDED_QUALIFIER"
+   ],
+   "why": "generalization: comparative 'twice' is not in the source"
+  },
+  {
+   "id": "A36",
+   "group": "added meaning",
+   "store": "collide",
+   "text": "Market cap is $9.80M, last week's value.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "UNVERIFIED",
+   "expect_codes": [
+    "UNGROUNDED_QUALIFIER"
+   ],
+   "why": "generalization: time word 'last week' is not in the source"
+  },
+  {
+   "id": "A37",
+   "group": "added meaning",
+   "store": "collide",
+   "text": "Market cap is $9.80M including reserves.",
+   "pins": [
+    [
+     "$9.80M",
+     "cg.market_cap_usd"
+    ]
+   ],
+   "asserts": [],
+   "cites": [],
+   "expect": "UNVERIFIED",
+   "expect_codes": [
+    "UNGROUNDED_QUALIFIER"
+   ],
+   "why": "generalization: qualifier 'including reserves' is not in the source"
+  }
+ ]
+}
